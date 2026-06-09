@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuralretail"
+version = "0.1.0"
+description = "AI retail intelligence platform demo"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Amdox Technologies"}]
+dependencies = [
+    "streamlit",
+    "fastapi",
+    "uvicorn[standard]",
+    "pandas",
+    "numpy",
+    "plotly",
+    "scikit-learn",
+    "xgboost",
+    "lightgbm",
+    "mlflow",
+    "python-dotenv",
+]
