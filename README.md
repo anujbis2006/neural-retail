@@ -1,4 +1,4 @@
-# NeuralRetail — AI Sales Intelligence Platform
+# NeuralRetail — AI Sales Intelligence Platform.
 
 > **AMX-DS-2026-04** | Amdox Technologies | Data Science & Analytics | April 2026
 
